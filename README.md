@@ -1,34 +1,34 @@
 # Hi, I'm Mohamed Irfan S 👋
 
-### Computer Science & Engineering Student | Aspiring Data Analyst | Developer
+### Data Analyst | Computer Science & Engineering Student
 
-I'm a CSE student who enjoys learning by building projects, exploring data, and improving my programming and problem-solving skills.
+I'm a Computer Science & Engineering student building my skills in data analytics and working on practical projects. I enjoy exploring data, finding useful insights, and presenting information clearly.
 
-I'm interested in **Data Analytics, Python, SQL, and Web Development**. I use GitHub to document my learning journey and share projects I've worked on.
+My current focus is on **Python, SQL, Excel, Power BI, and data visualization**. I also practise programming and web development as part of my broader technical learning.
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 📊 Customer Trends Data Analysis
-A data analysis project combining SQL and Python, with Power BI as part of the project workflow.
+A project focused on exploring customer trends using data analysis tools.
 
 [View Repository](https://github.com/Irfan0729/Customer-Trends-Data-analysis-SQL-Python-PowerBI)
 
 ### 📈 Sales Analysis Dashboard
-A dashboard-focused project exploring sales data and presenting insights visually.
+A dashboard project focused on exploring sales data and presenting insights visually.
 
 [View Repository](https://github.com/Irfan0729/Sale-analysis-Dashboard)
+
+### 💻 LeetCode Practice
+A collection of coding practice as I strengthen my programming fundamentals and problem-solving skills.
+
+[View Repository](https://github.com/Irfan0729/Leetcode-problems)
 
 ### 🌐 LinkHero Growth Engine
 A web project focused on a LinkedIn services and lead-generation experience.
 
 [View Repository](https://github.com/Irfan0729/linkhero-growth-engine)
-
-### 💻 LeetCode Practice
-A collection of coding practice and problem-solving work as I strengthen my programming fundamentals.
-
-[View Repository](https://github.com/Irfan0729/Leetcode-problems)
 
 ### 🧮 Calculator
 A simple calculator project built with HTML and CSS.
@@ -39,27 +39,28 @@ A simple calculator project built with HTML and CSS.
 
 ## 🛠️ Skills & Tools
 
+- **Data Analytics:** Excel, SQL, Power BI, Pandas
 - **Programming:** Python, Java (learning)
-- **Data:** SQL, Pandas, Power BI, Excel
-- **Web:** HTML, CSS, JavaScript
+- **Web Development:** HTML, CSS, JavaScript
 - **Tools:** Git, GitHub
 
 ---
 
 ## 🌱 Currently Learning
 
-- Data Structures and Algorithms
-- Python and SQL for data analysis
+- Data analysis with Python and SQL
 - Data visualization and business intelligence
-- Building practical web and AI-powered projects
+- Statistics for data analysis
+- Data Structures and Algorithms
 
 ---
 
 ## 🤝 Let's Connect
 
 - **GitHub:** [@Irfan0729](https://github.com/Irfan0729)
-- **LinkedIn:** [Connect with me](https://www.linkedin.com/)
+- **LinkedIn:** [Mohamed Irfan S](https://www.linkedin.com/in/mohamed-irfan-s-464814328/)
+- **Portfolio:** Not available yet
 
 ---
 
-*Learning, building, and improving one project at a time.* 🚀
+*Learning, analysing, and building one project at a time.* 🚀
