@@ -1,66 +1,125 @@
+<div align="center">
+
 # Hi, I'm Mohamed Irfan S 👋
 
-### Data Analyst | Computer Science & Engineering Student
+### Data Analyst | CSE Student
 
-I'm a Computer Science & Engineering student building my skills in data analytics and working on practical projects. I enjoy exploring data, finding useful insights, and presenting information clearly.
+**Turning data into insights and insights into better decisions.**
 
-My current focus is on **Python, SQL, Excel, Power BI, and data visualization**. I also practise programming and web development as part of my broader technical learning.
+<a href="https://www.linkedin.com/in/mohamed-irfan-s-464814328/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+</a>
+<a href="https://github.com/Irfan0729">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub"/>
+</a>
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+I'm a Computer Science and Engineering student focused on **Data Analytics**. I enjoy working with data, identifying patterns, and communicating findings through clear visualizations and dashboards.
+
+- 📊 Interested in data analysis, business intelligence, and data visualization.
+- 🐍 Practising Python and Pandas for data cleaning and analysis.
+- 🗄️ Building SQL skills to explore data and answer business questions.
+- 📈 Creating dashboards with Excel and Power BI.
+- 🌱 Continuously improving my analytical and problem-solving skills.
+
+---
+
+## 🛠️ Technical Skills
+
+**Data Analytics**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+**Programming & Tools**
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 📊 Customer Trends Data Analysis
-A project focused on exploring customer trends using data analysis tools.
+### 01. Customer Shopping Behavior Analysis
+**Python · Pandas · SQL · Power BI**
 
-[View Repository](https://github.com/Irfan0729/Customer-Trends-Data-analysis-SQL-Python-PowerBI)
+An end-to-end analytics project exploring customer purchasing patterns, customer segments, product categories, discounts, and subscription behavior. Includes data cleaning, exploratory analysis, SQL business queries, and an interactive Power BI dashboard.
 
-### 📈 Sales Analysis Dashboard
-A dashboard project focused on exploring sales data and presenting insights visually.
+[**Explore Project →**](https://github.com/Irfan0729/Customer-Trends-Data-analysis-SQL-Python-PowerBI)
 
-[View Repository](https://github.com/Irfan0729/Sale-analysis-Dashboard)
+### 02. Sales Analysis Dashboard
+**Microsoft Excel · Pivot Tables · Pivot Charts · Slicers**
 
-### 💻 LeetCode Practice
-A collection of coding practice as I strengthen my programming fundamentals and problem-solving skills.
+An interactive Excel dashboard analysing sales performance, revenue by occasion and category, monthly trends, top products, and order distribution.
 
-[View Repository](https://github.com/Irfan0729/Leetcode-problems)
+[**Explore Project →**](https://github.com/Irfan0729/Sale-analysis-Dashboard)
 
-### 🌐 LinkHero Growth Engine
-A web project focused on a LinkedIn services and lead-generation experience.
+### 03. LeetCode Problem Solving
+**Programming · Data Structures · Problem Solving**
 
-[View Repository](https://github.com/Irfan0729/linkhero-growth-engine)
+A repository where I practise coding problems and strengthen my programming fundamentals.
 
-### 🧮 Calculator
-A simple calculator project built with HTML and CSS.
+[**Explore Repository →**](https://github.com/Irfan0729/Leetcode-problems)
 
-[View Repository](https://github.com/Irfan0729/CALCULATOR)
+### 04. Web Development Portfolio
+**HTML · CSS**
 
----
+A personal portfolio website project.
 
-## 🛠️ Skills & Tools
-
-- **Data Analytics:** Excel, SQL, Power BI, Pandas
-- **Programming:** Python, Java (learning)
-- **Web Development:** HTML, CSS, JavaScript
-- **Tools:** Git, GitHub
+[**Explore Project →**](https://github.com/Irfan0729/PORTFOLIO)
 
 ---
 
-## 🌱 Currently Learning
+## 🎯 Current Learning Focus
 
-- Data analysis with Python and SQL
-- Data visualization and business intelligence
+- Python for data analysis and automation
+- SQL querying and database concepts
+- Power BI dashboards and data storytelling
 - Statistics for data analysis
 - Data Structures and Algorithms
 
 ---
 
-## 🤝 Let's Connect
+## 💡 Professional Interests
 
-- **GitHub:** [@Irfan0729](https://github.com/Irfan0729)
-- **LinkedIn:** [Mohamed Irfan S](https://www.linkedin.com/in/mohamed-irfan-s-464814328/)
-- **Portfolio:** Not available yet
+**Data Analytics** · **Business Intelligence** · **Data Visualization** · **Python** · **SQL**
 
 ---
 
-*Learning, analysing, and building one project at a time.* 🚀
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Irfan0729&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Irfan0729&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+
+<img src="https://streak-stats.demolab.com?user=Irfan0729&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+I'm interested in connecting with data professionals, developers, and fellow learners.
+
+- **LinkedIn:** [Mohamed Irfan S](https://www.linkedin.com/in/mohamed-irfan-s-464814328/)
+- **GitHub:** [@Irfan0729](https://github.com/Irfan0729)
+- **Portfolio:** Coming soon
+
+<div align="center">
+
+*Building skills. Exploring data. Creating impact.*
+
+</div>
